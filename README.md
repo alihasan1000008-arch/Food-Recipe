@@ -1,16 +1,59 @@
-# React + Vite
+# 🍽️ Food Recipe Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Food Recipe website built with **React**, **Tailwind CSS**, and the **Forkify API**. Discover recipes, explore ingredients, and save your favorite meals in one place.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🔍 Search for recipes.
+- 🍲 View recipe details.
+- 🥗 Explore recipe ingredients.
+- ❤️ Add or remove recipes from Favorites.
+- 📱 Responsive design for different screen sizes.
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- Tailwind CSS
+- React Router DOM
+- Forkify API
+- Vite
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Follow these steps to run the project locally.
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/alihasan1000008-arch/Food-Recipe.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd Food-Recipe
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL shown in your terminal.
+
+## 👩‍💻 Author
+
+**Hifza Nasir**
+
+GitHub: [alihasan1000008-arch](https://github.com/alihasan1000008-arch)
+
+---
+
+⭐ If you like this project, feel free to explore the repository!
